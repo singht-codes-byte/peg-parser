@@ -26,7 +26,7 @@ peg_base (Component)
 ## Build
 Build using CMake
 ```
-cmake -S . -B build ...
+cmake -S . -B build
 ```
 
 ## Example Construction
